@@ -16,7 +16,7 @@
     {
       "id": "promotions",
       "repo": "promocoes",
-      "image": "promotions.png",
+      "image": "promotions.svg",
       "tech": [
         "Python",
         "Pandas",
@@ -112,7 +112,7 @@
     {
       "id": "personal",
       "repo": "Controle-financeiro",
-      "image": "personal-finance.png",
+      "image": "personal-finance.svg",
       "tech": [
         "Python",
         "Streamlit",
@@ -174,10 +174,10 @@
     "research_title": "Genotype–Phenotype Graph Learning Using Random Forests and Stability Selection",
     "home": {
       "title": "About me",
-      "role": "Undergraduate Researcher · CNPq · PET Statistics",
+      "role": "Undergraduate Researcher · CNPq · PET Estatística · SMALL Research",
       "paragraphs": [
         "I am a Statistics and Data Science undergraduate at the Federal University of São Carlos (UFSCar), with an expected graduation date of December 2028.",
-        "I am a member of PET Statistics and hold a CNPq undergraduate research scholarship. My research on genotype–phenotype graph learning is supervised by <a href=\"https://thiagorr162.github.io/\">Prof. Thiago Rodrigo Ramos</a>.",
+        "I am a member of PET Estatística and hold a CNPq undergraduate research scholarship. My research on genotype–phenotype graph learning is supervised by <a href=\"https://thiagorr162.github.io/\">Prof. Thiago Rodrigo Ramos</a>. I also collaborate with <a href=\"https://small-research.github.io/website/\" target=\"_blank\" rel=\"noopener noreferrer\">SMALL Research</a>.",
         "My interests include statistical modeling, machine learning, and graph learning. I work mainly with Python to build data analysis tools and research workflows."
       ]
     },
@@ -217,13 +217,19 @@
       "timeline": [
         [
           "2026–present",
+          "SMALL Research Collaborator",
+          "SMALL Research Group",
+          "Collaborating on statistical research projects, data analysis workflows, and methodological development for genotype–phenotype studies. See <a href=\"https://small-research.github.io/website/\" target=\"_blank\" rel=\"noopener noreferrer\">SMALL Research website</a>."
+        ],
+        [
+          "2026–present",
           "CNPq Undergraduate Research Fellow",
           "Federal University of São Carlos (UFSCar)",
           "Research on genotype–phenotype graph learning with high-dimensional data, Random Forests, and stability selection, supervised by Prof. Thiago Ramos. Implementation of experiments with repeated subsampling, variable importance, feature selection, and graph construction in Python using Pandas, NumPy, scikit-learn, and NetworkX."
         ],
         [
           "2026–present",
-          "PET Statistics · External Relations",
+          "PET Estatística · External Relations",
           "Federal University of São Carlos (UFSCar)",
           "Teaching, research, and outreach activities, with contributions to external communication and partnerships."
         ],
@@ -303,7 +309,7 @@
     "presentations": [
       {
         "title": "Introduction to pandas",
-        "description": "An introduction to pandas, NumPy, and Matplotlib, developed and taught by the PET Statistics group at UFSCar.",
+        "description": "An introduction to pandas, NumPy, and Matplotlib, developed and taught by the PET Estatística group at UFSCar.",
         "link": "View workshop materials",
         "language": "Materials in Portuguese",
         "id": "pandas-title",
@@ -311,7 +317,7 @@
       },
       {
         "title": "Introduction to SQL",
-        "description": "Introductory SQL materials from the PET Statistics group at UFSCar.",
+        "description": "Introductory SQL materials from the PET Estatística group at UFSCar.",
         "link": "View workshop materials",
         "language": "Materials in Portuguese",
         "id": "sql-title",
@@ -319,7 +325,7 @@
       },
       {
         "title": "Introduction to Power BI",
-        "description": "Introductory Power BI materials from the PET Statistics group at UFSCar.",
+        "description": "Introductory Power BI materials from the PET Estatística group at UFSCar.",
         "link": "View workshop materials",
         "language": "Materials in Portuguese",
         "id": "power-bi-title",
@@ -367,10 +373,10 @@
     "research_title": "Aprendizado de grafos genótipo-fenótipo via Floresta Aleatória e seleção de estabilidade",
     "home": {
       "title": "Sobre mim",
-      "role": "Iniciação científica · CNPq · PET Estatística",
+      "role": "Iniciação científica · CNPq · PET Estatística · SMALL Research",
       "paragraphs": [
         "Sou estudante de Estatística e Ciência de Dados na Universidade Federal de São Carlos (UFSCar), com previsão de formatura em dezembro de 2028.",
-        "Faço parte do PET Estatística e desenvolvo uma iniciação científica com bolsa CNPq. Minha pesquisa em aprendizado de grafos genótipo-fenótipo é orientada pelo <a href=\"https://thiagorr162.github.io/\">Prof. Thiago Rodrigo Ramos</a>.",
+        "Faço parte do PET Estatística e desenvolvo uma iniciação científica com bolsa CNPq. Minha pesquisa em aprendizado de grafos genótipo-fenótipo é orientada pelo <a href=\"https://thiagorr162.github.io/\">Prof. Thiago Rodrigo Ramos</a>. Também colaboro com <a href=\"https://small-research.github.io/website/\" target=\"_blank\" rel=\"noopener noreferrer\">SMALL Research</a>.",
         "Tenho interesse em modelagem estatística, aprendizado de máquina e aprendizado de grafos. Trabalho principalmente com Python no desenvolvimento de ferramentas de análise de dados e rotinas de pesquisa."
       ]
     },
@@ -408,6 +414,12 @@
     "background": {
       "title": "Formação e experiência",
       "timeline": [
+        [
+          "2026–atual",
+          "Colaborador SMALL Research",
+          "Grupo SMALL Research",
+          "Colaborando em projetos de pesquisa estatística, fluxos de trabalho de análise de dados e desenvolvimento metodológico para estudos genótipo–fenótipo. Confira o <a href=\"https://small-research.github.io/website/\" target=\"_blank\" rel=\"noopener noreferrer\">site do SMALL Research</a>."
+        ],
         [
           "2026–atual",
           "Iniciação científica · Bolsista CNPq",

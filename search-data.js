@@ -75,17 +75,17 @@ window.siteSearch = {
       {
         "title": "Introduction to pandas",
         "url": "presentations.html#pandas-title",
-        "description": "An introduction to pandas, NumPy, and Matplotlib, developed and taught by the PET Statistics group at UFSCar."
+        "description": "An introduction to pandas, NumPy, and Matplotlib, developed and taught by the PET Estatística group at UFSCar."
       },
       {
         "title": "Introduction to SQL",
         "url": "presentations.html#sql-title",
-        "description": "Introductory SQL materials from the PET Statistics group at UFSCar."
+        "description": "Introductory SQL materials from the PET Estatística group at UFSCar."
       },
       {
         "title": "Introduction to Power BI",
         "url": "presentations.html#power-bi-title",
-        "description": "Introductory Power BI materials from the PET Statistics group at UFSCar."
+        "description": "Introductory Power BI materials from the PET Estatística group at UFSCar."
       }
     ],
     "ui": {

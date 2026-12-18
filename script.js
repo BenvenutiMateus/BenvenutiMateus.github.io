@@ -1,4 +1,15 @@
 (() => {
+  window.filterProjects = function(filter) {
+    document.querySelectorAll('[data-filter]').forEach(item => {
+      const active = item.dataset.filter === filter;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    document.querySelectorAll('.work-card[data-project-type]').forEach(card => {
+      card.hidden = filter !== 'all' && card.dataset.projectType !== filter;
+    });
+  };
+
   const root = document.documentElement;
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   let preference = null;
@@ -30,5 +41,37 @@
     });
     const year = document.getElementById('year');
     if (year) year.textContent = new Date().getFullYear();
+
+    document.querySelectorAll('[data-filter]').forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        document.querySelectorAll('[data-filter]').forEach(item => {
+          const active = item === button;
+          item.classList.toggle('active', active);
+          item.setAttribute('aria-pressed', String(active));
+        });
+        document.querySelectorAll('.work-card[data-project-type]').forEach(card => {
+          card.hidden = filter !== 'all' && card.dataset.projectType !== filter;
+        });
+      });
+    });
+
+    document.querySelectorAll('[data-copy-email]').forEach(button => {
+      button.addEventListener('click', async () => {
+        const email = button.dataset.copyEmail;
+        try {
+          await navigator.clipboard.writeText(email);
+          const original = button.textContent;
+          button.textContent = button.dataset.copied || 'Copied';
+          window.setTimeout(() => { button.textContent = original; }, 1800);
+        } catch {
+          window.location.href = `mailto:${email}`;
+        }
+      });
+    });
+
+    document.querySelector('.back-to-top')?.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
   });
 })();

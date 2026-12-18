@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" fill="none"><rect width="600" height="240" fill="#edf2f5"/><g stroke="#386782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="60" width="120" height="120" rx="6"/><path d="M40 86h120M58 106h84M58 126h60M58 154h40M184 120h48m-12-12 12 12-12 12"/><rect x="260" y="55" width="90" height="130" rx="6"/><path d="M275 74h60v26h-60zM278 121h8m16 0h8m16 0h8M278 142h8m16 0h8m16 0h8M278 163h8m16 0h8m16 0h8M378 120h48m-12-12 12 12-12 12M461 55h65l25 25v105h-90zM526 55v25h25M477 106h57M477 128h57M477 150h57M477 172h30"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="title">
+  <title id="title">Mercado Livre product comparison</title>
+  <rect width="600" height="240" fill="#ebe7dc"/>
+  <rect x="34" y="28" width="532" height="184" rx="8" fill="#fbfaf7" stroke="#cfc7b7"/>
+  <text x="58" y="58" fill="#3f6657" font-family="Arial, sans-serif" font-size="13" font-weight="700">COMPARAÇÃO DE PRODUTOS</text>
+  <g fill="#fff" stroke="#d5cdbd">
+    <rect x="58" y="76" width="150" height="112" rx="5"/><rect x="225" y="76" width="150" height="112" rx="5"/><rect x="392" y="76" width="150" height="112" rx="5"/>
+  </g>
+  <g fill="#eee9dc"><rect x="72" y="90" width="122" height="58" rx="3"/><rect x="239" y="90" width="122" height="58" rx="3"/><rect x="406" y="90" width="122" height="58" rx="3"/></g>
+  <g fill="#68766c" font-family="Arial, sans-serif" font-size="10">
+    <text x="72" y="166">R$ 348,00</text><text x="239" y="166">R$ 410,00</text><text x="406" y="166">R$ 379,50</text>
+  </g>
+  <g fill="#31483d" font-family="Arial, sans-serif" font-size="11" font-weight="700">
+    <text x="72" y="182">Liquido R$ 281</text><text x="239" y="182">Liquido R$ 315</text><text x="406" y="182">Liquido R$ 296</text>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1797553125.88996 "/home/usuario/Projetos/BenvenutiMateus.github.io/assets/cv_pt_mateus_benvenuti.tex" "cv_pt_mateus_benvenuti.pdf" "cv_pt_mateus_benvenuti" 1797553126.097 0
+["pdflatex"] 1797553962.7515 "/home/usuario/Projetos/BenvenutiMateus.github.io/assets/cv_pt_mateus_benvenuti.tex" "cv_pt_mateus_benvenuti.pdf" "cv_pt_mateus_benvenuti" 1797553962.96492 0
   "/etc/texmf/web2c/texmf.cnf" 1784057203.44099 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/usuario/Projetos/BenvenutiMateus.github.io/assets/cv_pt_mateus_benvenuti.tex" 1797553104.13899 5367 9ae3c048c20b51bd072e14ab277a57f1 ""
+  "/home/usuario/Projetos/BenvenutiMateus.github.io/assets/cv_pt_mateus_benvenuti.tex" 1797553962.57205 5344 7836fc47f2d6543ce788838db74d26ed ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm" 1136768653 3584 adb004a0c8e7c46ee66cad73671f37b4 ""
   "/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
@@ -88,9 +88,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1769369718 41603 27f93b3067076450172040dcd57ca8b3 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1792507780 128227 ed67923a37f7748d267799454bc1f95b ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1797341271 2237498 141b2657e1254a0e8a73c2e01934e83d ""
-  "cv_pt_mateus_benvenuti.aux" 1797553126.06499 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
-  "cv_pt_mateus_benvenuti.out" 1797553126.05045 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "cv_pt_mateus_benvenuti.tex" 1797553104.13899 5367 9ae3c048c20b51bd072e14ab277a57f1 ""
+  "cv_pt_mateus_benvenuti.aux" 1797553962.93199 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
+  "cv_pt_mateus_benvenuti.out" 1797553962.91652 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "cv_pt_mateus_benvenuti.tex" 1797553962.57205 5344 7836fc47f2d6543ce788838db74d26ed ""
   (generated)
   "cv_pt_mateus_benvenuti.aux"
   "cv_pt_mateus_benvenuti.log"

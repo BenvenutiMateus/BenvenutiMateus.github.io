@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="title">
+  <title id="title">Personal finance dashboard</title>
+  <rect width="600" height="240" fill="#e8ece7"/>
+  <rect x="34" y="24" width="532" height="192" rx="8" fill="#fbfcfa" stroke="#cbd3c9"/>
+  <rect x="34" y="24" width="112" height="192" rx="8" fill="#f1f3ef"/>
+  <rect x="34" y="208" width="112" height="8" fill="#f1f3ef"/>
+  <circle cx="64" cy="54" r="10" fill="#83988b"/>
+  <rect x="52" y="78" width="76" height="8" rx="4" fill="#c6cec5"/><rect x="52" y="98" width="58" height="8" rx="4" fill="#d7dcd4"/>
+  <text x="172" y="58" fill="#31483d" font-family="Arial, sans-serif" font-size="16" font-weight="700">Visão mensal</text>
+  <g fill="#f1f3ef" stroke="#cfd6cd">
+    <rect x="172" y="76" width="112" height="56" rx="5"/><rect x="298" y="76" width="112" height="56" rx="5"/><rect x="424" y="76" width="112" height="56" rx="5"/>
+  </g>
+  <g fill="#67766d" font-family="Arial, sans-serif" font-size="9"><text x="182" y="94">Receitas</text><text x="308" y="94">Despesas</text><text x="434" y="94">Saldo</text></g>
+  <g fill="#31483d" font-family="Arial, sans-serif" font-size="17" font-weight="700"><text x="182" y="117">R$ 7.000</text><text x="308" y="117">R$ 4.500</text><text x="434" y="117">R$ 2.500</text></g>
+  <g stroke="#dde2da"><path d="M172 166h364M172 188h364"/></g>
+  <rect x="196" y="156" width="36" height="32" rx="3" fill="#93ad9d"/>
+  <rect x="250" y="146" width="36" height="42" rx="3" fill="#71917e"/>
+  <rect x="304" y="151" width="36" height="37" rx="3" fill="#93ad9d"/>
+  <rect x="358" y="138" width="36" height="50" rx="3" fill="#71917e"/>
+  <rect x="412" y="143" width="36" height="45" rx="3" fill="#93ad9d"/>
+  <rect x="466" y="132" width="36" height="56" rx="3" fill="#71917e"/>
+</svg>

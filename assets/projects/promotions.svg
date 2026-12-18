@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="title">
+  <title id="title">Promotions spreadsheet workflow</title>
+  <rect width="600" height="240" fill="#ece7dc"/>
+  <rect x="34" y="30" width="532" height="180" rx="8" fill="#fbfaf7" stroke="#cfc7b7"/>
+  <rect x="34" y="30" width="532" height="32" rx="8" fill="#ded8c9"/>
+  <rect x="34" y="54" width="532" height="8" fill="#ded8c9"/>
+  <circle cx="55" cy="46" r="4" fill="#8b978d"/>
+  <circle cx="68" cy="46" r="4" fill="#b3a98f"/>
+  <circle cx="81" cy="46" r="4" fill="#c1b48f"/>
+  <text x="58" y="86" fill="#3f6657" font-family="Arial, sans-serif" font-size="12" font-weight="700">PRODUTOS</text>
+  <g fill="#ded9cd"><rect x="58" y="100" width="130" height="10" rx="2"/><rect x="58" y="122" width="130" height="10" rx="2"/><rect x="58" y="144" width="130" height="10" rx="2"/><rect x="58" y="166" width="130" height="10" rx="2"/></g>
+  <path d="M220 118h70m-12-12 12 12-12 12" fill="none" stroke="#7a806f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="317" y="86" fill="#3f6657" font-family="Arial, sans-serif" font-size="12" font-weight="700">PREÇOS FINAIS</text>
+  <g stroke="#d1cbba" fill="#fff">
+    <rect x="317" y="100" width="224" height="24" rx="3"/><rect x="317" y="130" width="224" height="24" rx="3"/><rect x="317" y="160" width="224" height="24" rx="3"/>
+  </g>
+  <g fill="#4a554f" font-family="Arial, sans-serif" font-size="11"><text x="328" y="116">SKU 1042  ·  R$ 89,90</text><text x="328" y="146">SKU 1049  ·  R$ 129,40</text><text x="328" y="176">SKU 1081  ·  R$ 64,50</text></g>
+</svg>
