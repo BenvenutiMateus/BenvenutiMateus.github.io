@@ -1,0 +1,108 @@
+\documentclass[9pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{primary}{RGB}{2,132,199}
+
+\hypersetup{
+  pdftitle={Resume - Mateus Jardim Benvenuti},
+  pdfauthor={Mateus Jardim Benvenuti},
+  pdfsubject={Data internship}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1em,itemsep=0pt,topsep=1pt,parsep=0pt}
+\pagestyle{empty}
+\titleformat{\section}
+  {\color{primary}\large\bfseries}
+  {}{0em}{}[\vspace{-2pt}\color{primary}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\role}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\[-1pt]
+  {\small\textit{#3} \hfill #4}
+  \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Mateus Jardim Benvenuti}\\[3pt]
+  {\small São Carlos, Brazil
+  $\mid$ mateusbenvenuti@estudante.ufscar.br
+  $\mid$ \href{https://github.com/BenvenutiMateus}{github.com/BenvenutiMateus}
+  $\mid$ \href{https://www.linkedin.com/in/mateusbenvenuti/}{linkedin.com/in/mateusbenvenuti}}
+\end{center}
+
+\section*{Summary}
+Statistics and Data Science undergraduate at UFSCar, CNPq research fellow, and member of PET Estatística and SMALL Research. Practical experience in Python, statistical analysis, machine learning, visualization, and data automation. Seeking a data internship to turn data into decisions with emphasis on data quality, reproducibility, and clear communication.
+
+\section*{Education}
+\role{B.Sc. in Statistics and Data Science}{2025 -- Dec 2028 (expected)}
+{Federal University of São Carlos (UFSCar)}{São Carlos, Brazil}
+Weighted average: 7.72/10.
+
+\textbf{Relevant coursework:} Statistical Programming, Statistical Inference, Probability, Linear Algebra, Machine Learning, Data Visualization, and Database Systems.
+
+\section*{Experience}
+\role{CNPq Undergraduate Research Fellow}{2026 -- present}
+{Federal University of São Carlos (UFSCar)}{São Carlos, Brazil}
+\begin{itemize}
+  \item Research genotype--phenotype graph learning with high-dimensional data using Random Forests and stability selection.
+  \item Build reproducible Python workflows with Pandas, NumPy, scikit-learn, and NetworkX for variable importance analysis and dependency representation.
+  \item Document hypotheses, assumptions, and findings in version-controlled notebooks and code.
+\end{itemize}
+
+\role{PET Estatística - External Relations}{2026 -- present}
+{Federal University of São Carlos (UFSCar)}{São Carlos, Brazil}
+\begin{itemize}
+  \item Develop hands-on Python, SQL, and Power BI workshop materials for undergraduate students.
+  \item Support teaching, research, and outreach activities focused on the practical application of Statistics.
+\end{itemize}
+
+\role{E-commerce Manager}{Jul 2025 -- Jun 2026}
+{Brás \& Cia Comércio de Roupas e Acessórios LTDA}{Brazil}
+\begin{itemize}
+  \item Managed product listings, sales monitoring, and commercial routines for the e-commerce channel.
+  \item Organized inventory and pricing information and supported the commercial operation through regular tracking and records.
+\end{itemize}
+
+\section*{Selected Projects}
+\role{Marketplace Promotions}{}
+{Python, Pandas, Streamlit, OpenPyXL}{\href{https://github.com/BenvenutiMateus/promocoes}{GitHub}}
+\begin{itemize}
+  \item Automate matching between product spreadsheets and price databases, validating formulas, SKUs, and identifiers before export.
+  \item Generate marketplace-ready files containing final promotion prices.
+\end{itemize}
+
+\role{Personal Finance Control}{}
+{Python, Streamlit, Pandas, Plotly, Turso}{\href{https://github.com/BenvenutiMateus/Controle-financeiro}{GitHub}}
+\begin{itemize}
+  \item Build a dashboard for income, expenses, and recurring bills with monthly summaries, spending distributions, and historical trends.
+  \item Implement data persistence in Turso and interactive analysis interfaces.
+\end{itemize}
+
+\role{Mercado Livre Product Analysis}{}
+{Python, Streamlit, BeautifulSoup, ReportLab}{\href{https://github.com/BenvenutiMateus/analises_ml}{GitHub}}
+\begin{itemize}
+  \item Extract listing data, compare products, and estimate net values based on fees provided by the user.
+  \item Organize results and export analysis reports in PDF.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, SQL, R, Julia (basic), Bash.\\
+\textbf{Data and Machine Learning:} Pandas, NumPy, scikit-learn, Statsmodels, EDA, feature engineering, Random Forests, variable importance, stability selection.\\
+\textbf{Visualization and BI:} Streamlit, Matplotlib, Plotly, Seaborn, Power BI, advanced Excel.\\
+\textbf{Databases and Tools:} SQLite, PostgreSQL (basic), Turso, Git, GitHub, Jupyter, LaTeX, Linux.
+
+\section*{Languages and Work Authorization}
+Portuguese (native) $\mid$ English (advanced, C1) $\mid$ Italian (native). Italian citizen with an EU passport; eligible to work in any EU country without visa sponsorship.
+
+\end{document}

@@ -1,0 +1,109 @@
+\documentclass[9pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{primary}{RGB}{2,132,199}
+\definecolor{secondary}{RGB}{30,41,59}
+
+\hypersetup{
+  pdftitle={Curriculo - Mateus Jardim Benvenuti},
+  pdfauthor={Mateus Jardim Benvenuti},
+  pdfsubject={Estagio em Dados}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1em,itemsep=0pt,topsep=1pt,parsep=0pt}
+\pagestyle{empty}
+\titleformat{\section}
+  {\color{primary}\large\bfseries}
+  {}{0em}{}[\vspace{-2pt}\color{primary}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\role}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\[-1pt]
+  {\small\textit{#3} \hfill #4}
+  \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Mateus Jardim Benvenuti}\\[3pt]
+  {\small São Carlos, SP, Brasil
+  $\mid$ mateusbenvenuti@estudante.ufscar.br
+  $\mid$ \href{https://github.com/BenvenutiMateus}{github.com/BenvenutiMateus}
+  $\mid$ \href{https://www.linkedin.com/in/mateusbenvenuti/}{linkedin.com/in/mateusbenvenuti}}
+\end{center}
+
+\section*{Resumo}
+Estudante de Estatística e Ciência de Dados na UFSCar, bolsista CNPq e membro do PET Estatística e da SMALL Research. Experiência prática em Python, análise estatística, aprendizado de máquina, visualização e automação de dados. Busca estágio para transformar dados em decisões, com atenção à qualidade dos dados, reprodutibilidade e comunicação dos resultados.
+
+\section*{Educação}
+\role{Bacharelado em Estatística e Ciência de Dados}{2025 -- dez. 2028 (previsto)}
+{Universidade Federal de São Carlos (UFSCar)}{São Carlos, SP}
+Média ponderada: 7,72/10.
+
+\textbf{Disciplinas relevantes:} Programação Estatística, Inferência Estatística, Probabilidade, Álgebra Linear, Aprendizado de Máquina, Visualização de Dados e Sistemas de Banco de Dados.
+
+\section*{Experiência}
+\role{Bolsista CNPq de Iniciação Científica}{2026 -- atual}
+{Universidade Federal de São Carlos (UFSCar)}{São Carlos, SP}
+\begin{itemize}
+  \item Pesquiso aprendizado de grafos genótipo--fenótipo em dados de alta dimensionalidade, com Florestas Aleatórias e seleção de estabilidade.
+  \item Construo fluxos reprodutíveis em Python com Pandas, NumPy, scikit-learn e NetworkX para análise de importância de variáveis e representação de dependências.
+  \item Documento hipóteses, premissas e resultados em notebooks e códigos versionados.
+\end{itemize}
+
+\role{PET Estatística - Relações Externas}{2026 -- atual}
+{Universidade Federal de São Carlos (UFSCar)}{São Carlos, SP}
+\begin{itemize}
+  \item Desenvolvo materiais práticos de minicursos em Python, SQL e Power BI para estudantes de graduação.
+  \item Apoio atividades de ensino, pesquisa e extensão voltadas à divulgação e aplicação da Estatística.
+\end{itemize}
+
+\role{Gerente de E-commerce}{jul. 2025 -- jun. 2026}
+{Brás \& Cia Comércio de Roupas e Acessórios LTDA}{Brasil}
+\begin{itemize}
+  \item Gerencio produtos, acompanhamentos de vendas e rotinas comerciais do canal de e-commerce.
+  \item Organizo informações de estoque e preços e apoio a operação comercial com registros e acompanhamento periódico.
+\end{itemize}
+
+\section*{Projetos Selecionados}
+\role{Promoções para Marketplaces}{}
+{Python, Pandas, Streamlit, OpenPyXL}{\href{https://github.com/BenvenutiMateus/promocoes}{GitHub}}
+\begin{itemize}
+  \item Automatizo a correspondência entre planilhas de produtos e bases de preços, validando fórmulas, SKUs e identificadores antes da exportação.
+  \item Gero arquivos com preços finais prontos para as promoções de cada marketplace.
+\end{itemize}
+
+\role{Controle Financeiro Pessoal}{}
+{Python, Streamlit, Pandas, Plotly, Turso}{\href{https://github.com/BenvenutiMateus/Controle-financeiro}{GitHub}}
+\begin{itemize}
+  \item Desenvolvo painel para receitas, despesas e contas recorrentes, com resumos mensais, distribuição de gastos e tendências históricas.
+  \item Implemento persistência dos dados em banco Turso e interfaces interativas para análise.
+\end{itemize}
+
+\role{Análise de Produtos do Mercado Livre}{}
+{Python, Streamlit, BeautifulSoup, ReportLab}{\href{https://github.com/BenvenutiMateus/analises_ml}{GitHub}}
+\begin{itemize}
+  \item Extraio dados de anúncios, comparo produtos e simulo valores líquidos considerando tarifas informadas pelo usuário.
+  \item Organizo os resultados e exporto relatórios em PDF.
+\end{itemize}
+
+\section*{Competências Técnicas}
+\textbf{Linguagens:} Python, SQL, R, Julia (básico), Bash.\\
+\textbf{Dados e Machine Learning:} Pandas, NumPy, scikit-learn, Statsmodels, EDA, engenharia de atributos, Florestas Aleatórias, importância de variáveis, seleção de estabilidade.\\
+\textbf{Visualização e BI:} Streamlit, Matplotlib, Plotly, Seaborn, Power BI, Excel avançado.\\
+\textbf{Banco de Dados e Ferramentas:} SQLite, PostgreSQL (básico), Turso, Git, GitHub, Jupyter, LaTeX, Linux.
+
+\section*{Idiomas e Autorização de Trabalho}
+Português (nativo) $\mid$ Inglês (avançado, C1) $\mid$ Italiano (nativo). Cidadão italiano com passaporte da União Europeia; elegível para trabalhar em qualquer país da UE sem visto.
+
+\end{document}
